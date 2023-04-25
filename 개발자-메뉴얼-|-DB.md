@@ -1,4 +1,4 @@
-# MongoDB Atlas | 메인 DB
+# 01 MongoDB Atlas | 메인 DB
 
 ## There are two types of DB; Root DB and academy DB
 - Root DB(`root-db`)
@@ -11,9 +11,8 @@
 ⚠️ 최신 구조는 `backend>models` 확인
 
 ### ERD
-[https://dbdiagram.io/d/62df68a80d66c746554cf4ad](https://dbdiagram.io/d/62df68a80d66c746554cf4ad)
 ![image](https://user-images.githubusercontent.com/19641212/234261100-e7f226cc-3635-4b61-a081-febdbbaafee1.png)
-
+🔗 [https://dbdiagram.io/d/62df68a80d66c746554cf4ad](https://dbdiagram.io/d/62df68a80d66c746554cf4ad)
 
 ### 세부 설계
 
@@ -30,11 +29,11 @@
 
 
 
-# Redis Cloud | 캐시 DB
+# 02 Redis Cloud | 캐시 DB
 ## 로그인 세션 
 ## 소켓 정보
 
-# AWS S3 | 파일 저장소
+# 03 AWS S3 | 파일 저장소
 ## Academy의 archive 파일
 ## 백업 파일
 ## 로그
