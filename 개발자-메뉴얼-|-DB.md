@@ -15,8 +15,7 @@
 
 | **No** | **Model** | **Indexes** | **Fields (특이사항)** | 
 | :----: | :--------:|  :--------: | :-------- | 
-|   01   | <img src="https://user-images.githubusercontent.com/19641212/234277021-a3ff3a5c-cc5d-498c-8d74-041fa25bc7fd.png" width="52" height="52"> <br/> **Academy** <br/> **아카데미** 정보 | <table> <thead>  <tr> <th>Name</th> <th>Property</th> </tr> </thead> <tbody> <tr> <td>_id</td> <td><code>UNIQUE</code></td> </tr> <tr> <td>academyId_1</td> <td><code>UNIQUE</code></td> </tr> </tbody> </table> | `dbName`: academy를 생성할 때 `{{academyId}}-db`로 자동 설정됨 <br/> `isActivated`: `false`인 경우 아카데미 로그인이 제한됨 <br/>  |
-|   02   | <img src="https://user-images.githubusercontent.com/19641212/234277021-a3ff3a5c-cc5d-498c-8d74-041fa25bc7fd.png" width="52" height="52"> <br/> **Academy** <br/> **아카데미** 정보 | <table> <thead>  <tr> <th>Name</th> <th>Property</th> </tr> </thead> <tbody> <tr> <td>_id</td> <td><code>UNIQUE</code></td> </tr> <tr> <td>academyId_1</td> <td><code>UNIQUE</code></td> </tr> </tbody> </table> | `dbName`: academy를 생성할 때 `{{academyId}}-db`로 자동 설정됨 <br/> `isActivated`: `false`인 경우 아카데미 로그인이 제한됨 <br/>  |
+|   01   | <img src="https://user-images.githubusercontent.com/19641212/234277021-a3ff3a5c-cc5d-498c-8d74-041fa25bc7fd.png" width="52" height="52"> <br/> **Academy** <br/> **아카데미** 정보 | <table> <thead>  <tr> <th>Name</th> <th>Property</th> </tr> </thead> <tbody> <tr> <td>_id</td> <td><code>UNIQUE</code></td> </tr> <tr> <td>academyId_1</td> <td><code>UNIQUE</code></td> </tr> </tbody> </table> | <ul><li>`dbName`: academy를 생성할 때 `{{academyId}}-db`로 자동 설정됨 </li><li> `isActivated`: `false`인 경우 아카데미 로그인이 제한됨 </li></ul>  |
 
 
 # 02 Redis Cloud | 캐시 DB
