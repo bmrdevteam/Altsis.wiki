@@ -9,6 +9,27 @@
 
 ## 데이터 모델 설계
 ⚠️ 최신 구조는 `backend>models` 확인
+
+### ERD
+[https://dbdiagram.io/d/62df68a80d66c746554cf4ad](https://dbdiagram.io/d/62df68a80d66c746554cf4ad)
+![image](https://user-images.githubusercontent.com/19641212/234261100-e7f226cc-3635-4b61-a081-febdbbaafee1.png)
+
+
+### 세부 설계
+
+#### Academy (아카데미 정보)
+<details>
+  <summary>Indexes</summary>
+
+| **Name**        | **Property** |
+|-----------------|--------------|
+| **_id**         | UNIQUE       |
+| **academyId_1** | UNIQUE       |
+
+</details>
+
+
+
 # Redis Cloud | 캐시 DB
 ## 로그인 세션 
 ## 소켓 정보
