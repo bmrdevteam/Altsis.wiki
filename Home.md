@@ -1,1 +1,1 @@
-Welcome to the school-information-system wiki!
+ALTSIS Wiki
