@@ -87,12 +87,23 @@ https://github.com/bmrdevteam/school-information-system/assets/19641212/7d8e473f
 ## 기록·문서 관련 기능
 
 ### 학교 기록 양식 설정 🔵
+![USchoolFormArchive](https://github.com/bmrdevteam/school-information-system/assets/19641212/1752d599-6321-4d67-963c-c3bcf0d601e5)
 
 ### 기록 입력 ⚪
 
-### 출력 양식 생성 (에디터 필요)🔵
+#### 1. 누적 기록 입력
+![UArchive1](https://github.com/bmrdevteam/school-information-system/assets/19641212/26c4cf0e-6a3e-4b16-947e-c2110d13f377)
+#### 2. 단일 기록 입력
+![UArchive2](https://github.com/bmrdevteam/school-information-system/assets/19641212/330a8e86-d0ad-4024-ba1e-f75b2dce440d)
+
+### 출력 양식 생성(에디터 필요)🔵
+![CFormPrint](https://github.com/bmrdevteam/school-information-system/assets/19641212/9709fe06-8ada-4a34-85ca-4bfbdd6e22b1)
+
 
 ### 문서 조회 ⚪
+![RDocument](https://github.com/bmrdevteam/school-information-system/assets/19641212/3c896f56-7a55-49b4-ba1c-93ee5db03eeb)
+
+
 
 ## 편의 기능
 
