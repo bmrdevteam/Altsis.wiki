@@ -33,8 +33,8 @@
 #### 기본 생성
 ![CSeason](https://github.com/bmrdevteam/school-information-system/assets/19641212/4c1e65ef-2c6d-4868-b107-922d88fcfa27)
 
-
 #### 복사하여 생성
+![CCopySeason](https://github.com/bmrdevteam/school-information-system/assets/19641212/74abc4ee-f23c-4638-b759-4f267dcabca1)
 
 ### 학기에 사용자 등록 🔵
 ![CRegistration](https://github.com/bmrdevteam/school-information-system/assets/19641212/8acb70bf-e71f-492c-af83-96bd71ea153e)
@@ -47,28 +47,42 @@
 
 
 ### 학기 양식 설정 🔵
-
 1. 시간표 양식 (에디터 필요)
+![UFormTimetable](https://github.com/bmrdevteam/school-information-system/assets/19641212/6fb3ae8d-a5c3-4d7d-a8ea-9a363fbce7ef)
+
 2. 강의계획서 양식  (에디터 필요)
+![UFormSylabus](https://github.com/bmrdevteam/school-information-system/assets/19641212/8590ef3c-6d99-44e9-9480-d1f7855152b3)
+
 3. 평가 양식
+![UFormEvaluation](https://github.com/bmrdevteam/school-information-system/assets/19641212/2606d9c6-2545-49cc-9686-8455a8af6056)
 
 ### 학기 권한 설정 🔵
-
-1. 수업 개설 권한
-2. 수강신청 권한
-3. 평가 권한
+1. 수업 개설 권한; 2. 수강신청 권한; 3. 평가 권한
+![USeasonPermission](https://github.com/bmrdevteam/school-information-system/assets/19641212/12786622-07bd-445d-a18f-a8d5e994bd1c)
 
 ### 학기 활성화/비활성화 🔵
+![UActivateSeason](https://github.com/bmrdevteam/school-information-system/assets/19641212/f31f4561-49aa-4c4f-b882-732a3da6d1a3)
 
 ## 수업 관련 기능
 
 ### 강의계획서 생성 ⚪
+![CSyllabus](https://github.com/bmrdevteam/school-information-system/assets/19641212/82c1e603-ccc0-4272-a9b8-44cc67a3ecf9)
 
 ### 수강신청 ⚪
+![CEnrollment](https://github.com/bmrdevteam/school-information-system/assets/19641212/0a46bc38-e72c-46cf-ac60-3a8eaae85b06)
+> ⭐ 수강신청이 몰리는 경우 아래와 같이 수강신청 대기창이 활성화된다. 자세한 내용은 [#187](https://github.com/bmrdevteam/school-information-system/issues/187) 참고
+
+https://github.com/bmrdevteam/school-information-system/assets/19641212/7d8e473f-40dd-4935-9076-a136c227bf94
+
 
 ### 수업 초대 ⚪
+![CEnrollmentByMentor](https://github.com/bmrdevteam/school-information-system/assets/19641212/4e4c8f5a-7b98-4bfe-91ac-1b5f0a9e8fe4)
 
 ### 평가 ⚪
+![CEvaluation](https://github.com/bmrdevteam/school-information-system/assets/19641212/cdf858d6-8e6a-462e-8afa-4cde7d7486b5)
+> ❗ 기본적으로 교과목이 같은 수업은 한 학기 내에서 평가 정보가 동기화되고, 평가 단위가 '학년도'인 평가 항목은 한 학년도 내에서 평가 정보가 동기화된다.
+![CEvaluation2](https://github.com/bmrdevteam/school-information-system/assets/19641212/39a4fc73-96a9-4d9b-975a-6d83251f661c)
+
 
 ## 기록·문서 관련 기능
 
