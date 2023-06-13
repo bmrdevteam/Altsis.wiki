@@ -18,24 +18,33 @@
 ![CAcademy](https://github.com/bmrdevteam/school-information-system/assets/19641212/eb46c17a-74cb-40a7-b353-4e2d3c49edea)
 
 ### 학교 생성 🔴
+![CSchool](https://github.com/bmrdevteam/school-information-system/assets/19641212/45c09a4c-f6fc-4f1c-8872-8e5061f0f964)
 
 ### 사용자 계정 생성 🔴
+![CUsers](https://github.com/bmrdevteam/school-information-system/assets/19641212/5159672d-5c41-4b56-878f-9d6b00416a6e)
 
 ### 사용자 학교에 등록 🔴
+![CUserSchool](https://github.com/bmrdevteam/school-information-system/assets/19641212/c9950fcc-178d-4d76-a935-13b66d41718e)
 
 ## 학기 관련 기능
 
 ### 학기 생성 🔵
 
 #### 기본 생성
+![CSeason](https://github.com/bmrdevteam/school-information-system/assets/19641212/4c1e65ef-2c6d-4868-b107-922d88fcfa27)
+
 
 #### 복사하여 생성
 
 ### 학기에 사용자 등록 🔵
+![CRegistration](https://github.com/bmrdevteam/school-information-system/assets/19641212/8acb70bf-e71f-492c-af83-96bd71ea153e)
 
 ### 학기 교과목 설정 🔵
+![USeasonSubject](https://github.com/bmrdevteam/school-information-system/assets/19641212/bd4e9529-6599-4b6f-990a-47ccfaa9645f)
 
 ### 학기 강의실 설정 🔵
+![USeasonClassrooms](https://github.com/bmrdevteam/school-information-system/assets/19641212/74806d0f-a085-4552-9b05-52a57cd58866)
+
 
 ### 학기 양식 설정 🔵
 
