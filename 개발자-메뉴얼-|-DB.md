@@ -8,7 +8,7 @@
         - 학교, 사용자(관리자, 매니저, 멤버), 학기, …
 
 ## 데이터 모델 설계
-https://bmrdevteam.github.io/altsis/api/Models.html
+- https://bmrdevteam.github.io/altsis/api/Models.html
 
 # 02 Redis Cloud | 캐시 DB
 - 로그인 세션 저장
