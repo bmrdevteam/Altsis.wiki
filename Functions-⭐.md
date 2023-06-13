@@ -1,15 +1,13 @@
 # 주요 기능
 
-**권한 설정**
+> 아이콘 
 
-⚫ 소유자 권한 필요
-
-🔴 관리자 권한 필요 
-
-🔵 관리자 또는 매니저 권한 필요
-
-⚪ 모든 사용자 (기본값) 
-
+* ⚫ 소유자 권한 필요
+* 🔴 관리자 권한 필요 
+* 🔵 관리자 또는 매니저 권한 필요
+* ⚪ 모든 사용자 (기본값) 
+* ⚠️ 에디터 기능은 업그레이드 예정
+* 🧪 실험 중인 기능
 
 
 ## 아카데미, 학교 및 사용자 생성 기능
@@ -47,10 +45,10 @@
 
 
 ### 학기 양식 설정 🔵
-1. 시간표 양식 (에디터 필요)
+1. 시간표 양식 (에디터⚠️)
 ![UFormTimetable](https://github.com/bmrdevteam/school-information-system/assets/19641212/6fb3ae8d-a5c3-4d7d-a8ea-9a363fbce7ef)
 
-2. 강의계획서 양식  (에디터 필요)
+2. 강의계획서 양식 (에디터⚠️)
 ![UFormSylabus](https://github.com/bmrdevteam/school-information-system/assets/19641212/8590ef3c-6d99-44e9-9480-d1f7855152b3)
 
 3. 평가 양식
@@ -96,25 +94,27 @@ https://github.com/bmrdevteam/school-information-system/assets/19641212/7d8e473f
 #### 2. 단일 기록 입력
 ![UArchive2](https://github.com/bmrdevteam/school-information-system/assets/19641212/330a8e86-d0ad-4024-ba1e-f75b2dce440d)
 
-### 출력 양식 생성(에디터 필요)🔵
+### 출력 양식 생성(에디터⚠️)🔵
 ![CFormPrint](https://github.com/bmrdevteam/school-information-system/assets/19641212/9709fe06-8ada-4a34-85ca-4bfbdd6e22b1)
-
 
 ### 문서 조회 ⚪
 ![RDocument](https://github.com/bmrdevteam/school-information-system/assets/19641212/3c896f56-7a55-49b4-ba1c-93ee5db03eeb)
 
 
-
 ## 편의 기능
 
-### 일정 ⚪
-
-### 프로필 사진 설정 ⚪
+### 일정(구글 캘린더 연동🧪) ⚪
+https://github.com/bmrdevteam/school-information-system/assets/19641212/1006af77-a1d3-422a-9362-26da06421450
 
 ### 사용자 검색 ⚪
+![UserSearch](https://github.com/bmrdevteam/school-information-system/assets/19641212/bbcd381b-4c3b-40bc-b00b-9100e412979a)
 
 ### 알림 ⚪
+![CNotification](https://github.com/bmrdevteam/school-information-system/assets/19641212/e6232191-9b7b-4955-b361-1ad51aa3ac8f)
+
 
 ## 개발자 기능
 
 ### 백업 ⚫
+https://github.com/bmrdevteam/school-information-system/assets/19641212/10ed8af1-3797-4524-9df9-ca0326532ead
+
