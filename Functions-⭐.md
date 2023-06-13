@@ -15,6 +15,7 @@
 ## 아카데미, 학교 및 사용자 생성 기능
 
 ### 아카데미 생성 ⚫
+![CAcademy](https://github.com/bmrdevteam/school-information-system/assets/19641212/eb46c17a-74cb-40a7-b353-4e2d3c49edea)
 
 ### 학교 생성 🔴
 
