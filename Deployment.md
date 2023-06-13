@@ -1,4 +1,4 @@
-# 배포 설계
+# 배포 설계 | AWS
 
 ## 클라이언트 배포
 - AWS S3
@@ -14,12 +14,10 @@
 - AWS Route53
     - 서브도메인으로 서버 주소 할당
 
-# CI/CD
-
-## Github Actions
+# CI/CD | Gihub Actions
 > 배포용 Access Token을 발급받고 Github secret에 등록해야 함 (🔎드라이브>"배포 튜토리얼")
 
-### 클라이언트 배포 자동화
+## 클라이언트 배포 자동화
 - See `.github > workflows > frontend-pipeline.yml`
 - frontend 브랜치에 push가 일어나면 배포가 시작됨
 - CI/CD
@@ -29,7 +27,7 @@
     4. 빌드 파일 s3 클라이언트 배포용 버켓에 업로드
     5. 슬랙 알림
 
-### 서버 배포 자동화
+## 서버 배포 자동화
 - See `.github > workflows > backend-pipeline.yml`
 - backend 브랜치에 push가 일어나면 배포가 시작됨
 - CI
