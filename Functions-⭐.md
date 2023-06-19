@@ -68,7 +68,9 @@
 
 ### 수강신청 ⚪
 ![CEnrollment](https://github.com/bmrdevteam/school-information-system/assets/19641212/0a46bc38-e72c-46cf-ac60-3a8eaae85b06)
-> ⭐ 수강신청이 몰리는 경우 아래와 같이 수강신청 대기창이 활성화된다. 자세한 내용은 [#187](https://github.com/bmrdevteam/school-information-system/issues/187) 참고
+> 2023.06.19 [작업 일지](https://j3ss83.com/altsis/2023/06/19/%EC%88%98%EA%B0%95%EC%8B%A0%EC%B2%AD-%EC%B5%9C%EC%A0%81%ED%99%94-%EC%9D%BC%EC%A7%80.html)가 추가되었습니다
+
+> ⭐ 수강신청이 몰리는 경우 아래와 같이 수강신청 대기창이 활성화된다.
 
 https://github.com/bmrdevteam/school-information-system/assets/19641212/7d8e473f-40dd-4935-9076-a136c227bf94
 
