@@ -113,7 +113,7 @@ https://github.com/bmrdevteam/school-information-system/assets/19641212/1006af77
 
 ### 알림 ⚪
 ![CNotification](https://github.com/bmrdevteam/school-information-system/assets/19641212/e6232191-9b7b-4955-b361-1ad51aa3ac8f)
-
+> 2023.06.20 [작업 일지](https://j3ss83.com/altsis/2023/06/20/%EC%95%8C%EB%A6%BC-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84-%EC%9D%BC%EC%A7%80.html)가 추가되었습니다
 
 ## 개발자 기능
 
