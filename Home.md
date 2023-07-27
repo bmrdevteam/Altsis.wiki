@@ -1,5 +1,5 @@
-# Altsis(Alternative School Infomation System)
-Altsis는 학교에서 다루는 모든 형태의 정보를 관리합니다. 
+# Altsis
+Altsis(Alternative School Infomation System)는 학교에서 다루는 모든 형태의 정보를 관리합니다. 
 
     Alt : Alto & Alter >> 높은 수준과 대안성
     Sis : School Information System >> 학교에서 다루는 모든 정보를 위한 시스템
