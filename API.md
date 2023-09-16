@@ -1,5 +1,5 @@
 # API 문서
-- https://bmrdevteam.github.io/altsis/api/APIs.html
+- https://bmrdevteam.github.io/altsis-docs/api/APIs.html
 - `backend>controllers` 폴더 내의 각 컨트롤러 파일에서 jsdoc으로 문서를 정의한다
 - `npm run jsdoc` 실행 시 `backend>docs`에 html 파일이 생성됨 -> 이를 개발 문서 업로드 레포에 업로드한다
 
