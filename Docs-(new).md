@@ -239,3 +239,46 @@ saltRounds: 비밀번호 해싱을 위한 설정값 (passport)
 ### 테스트 작성
 
 - 기능을 하나 바꾸면 연결된 다른 기능들에 영향이 갈 수 있는데 이를 찾아내기 어렵다.
+
+# Frontend REAME.md
+
+이 리드미는 프론트엔드 구조와 설치 가이드라인을 설명합니다.
+
+## 사용 기술
+
+**서비스 개발**
+
+- **React**
+
+## 실행 가이드라인
+
+### 환경 설정
+
+프로젝트를 실행하려면 다음 환경 변수를 설정해야 합니다. 관리자에게 키를 받거나 새로 설정하세요.
+
+```yaml
+REACT_APP_GOOGLE_CLIENT_ID='구글 로그인에 사용되는 client ID (구글 클라우드에서 생성)'
+REACT_APP_SERVER_URL='cors 설정을 위한 클라이언트 주소'
+PORT=서버를 실행할 포트
+```
+**example**
+```yaml
+REACT_APP_GOOGLE_CLIENT_ID='[개인키].apps.googleusercontent.com'
+REACT_APP_SERVER_URL='http://localhost:8080'
+PORT=3030
+```
+### 실행 가이드라인
+
+1. 프로젝트를 클론합니다.
+
+2. `프로젝트 디렉토리 > frontend`로 이동합니다.
+
+3. 의존성 패키지를 설치합니다. 
+
+   `yarn`
+
+4. `.env` 파일을 생성하고, 필요한 환경 변수 값을 설정합니다.
+
+5. 서버를 실행합니다.
+
+   `yarn start`
