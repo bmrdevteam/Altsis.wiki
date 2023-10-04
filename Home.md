@@ -1,4 +1,4 @@
-# [Altsis](https://altsis.org/) &middot; [![Altsis license](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/bmrdevteam/school-information-system/blob/62cbf4be719fe13160df48a08d495215c9cac272/LICENSE)
+# [Altsis](https://altsis.org/) &middot; [![Altsis license](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/bmrdevteam/Altsis/blob/62cbf4be719fe13160df48a08d495215c9cac272/LICENSE)
 
 Altsis(Alternative School Infomation System)는 학교에서 다루는 모든 형태의 정보를 관리합니다. 
 
@@ -8,8 +8,8 @@ Altsis(Alternative School Infomation System)는 학교에서 다루는 모든 �
 
 ## 역사
 - 2016 [별무리학교](http://bmrschool.net) 수강 신청을 위한 맞춤형 학습 관리 시스템 [BLMS](https://github.com/devgoodway/BLMS_OSV) 개발 @[devgoodway](https://github.com/devgoodway)
-- 2022 BLMS를 발전시킨 [ALTSIS](https://github.com/bmrdevteam/school-information-system) 개발 @[devgoodway](https://github.com/devgoodway) @[jessie129j](https://github.com/jessie129j) @[seedlessapple](https://github.com/seedlessapple) and @[O-ye](https://github.com/O-ye)
-- 2023 [ALTSIS](https://github.com/bmrdevteam/school-information-system) 오픈 소스 프로젝트 시작 @[devgoodway](https://github.com/devgoodway)
+- 2022 BLMS를 발전시킨 [ALTSIS](https://github.com/bmrdevteam/Altsis) 개발 @[devgoodway](https://github.com/devgoodway) @[jessie129j](https://github.com/jessie129j) @[seedlessapple](https://github.com/seedlessapple) and @[O-ye](https://github.com/O-ye)
+- 2023 [ALTSIS](https://github.com/bmrdevteam/Altsis) 오픈 소스 프로젝트 시작 @[devgoodway](https://github.com/devgoodway)
 
 ## 주요특징
 ### 🏫 Multiple School
@@ -37,7 +37,7 @@ Altsis(Alternative School Infomation System)는 학교에서 다루는 모든 �
         * Docs(문서)
     * AcamdemyUser(학생, 교사)
 
-## [설치(backend)](https://github.com/bmrdevteam/school-information-system/wiki/Docs-(new)#%EC%8B%A4%ED%96%89-%EA%B0%80%EC%9D%B4%EB%93%9C%EB%9D%BC%EC%9D%B8-1)
+## [설치(backend)](https://github.com/bmrdevteam/Altsis/wiki/Docs-(new)#%EC%8B%A4%ED%96%89-%EA%B0%80%EC%9D%B4%EB%93%9C%EB%9D%BC%EC%9D%B8-1)
 ### 환경 설정
 
 프로젝트를 실행하려면 다음 환경 변수를 설정해야 합니다. 관리자에게 키를 받거나 새로 설정하세요.
@@ -100,9 +100,9 @@ saltRounds: 비밀번호 해싱을 위한 설정값 (passport)
 
    `yarn dev`
 
-### [처음 실행 시✨](https://github.com/bmrdevteam/school-information-system/wiki/Docs-(new)#%EC%B2%98%EC%9D%8C-%EC%8B%A4%ED%96%89-%EC%8B%9C)
+### [처음 실행 시✨](https://github.com/bmrdevteam/Altsis/wiki/Docs-(new)#%EC%B2%98%EC%9D%8C-%EC%8B%A4%ED%96%89-%EC%8B%9C)
 
-## [설치(frontend)](https://github.com/bmrdevteam/school-information-system/wiki/Docs-(new)#%EC%8B%A4%ED%96%89-%EA%B0%80%EC%9D%B4%EB%93%9C%EB%9D%BC%EC%9D%B8-2)
+## [설치(frontend)](https://github.com/bmrdevteam/Altsis/wiki/Docs-(new)#%EC%8B%A4%ED%96%89-%EA%B0%80%EC%9D%B4%EB%93%9C%EB%9D%BC%EC%9D%B8-2)
 ### 환경 설정
 
 프로젝트를 실행하려면 다음 환경 변수를 설정해야 합니다. 관리자에게 키를 받거나 새로 설정하세요.
@@ -138,33 +138,33 @@ PORT=3030
 
 ## 문서
 
-Altsis와 관련된 문서는 [Github Page](https://github.com/bmrdevteam/school-information-system)에서 확인 할 수 있습니다.
+Altsis와 관련된 문서는 [Github Page](https://github.com/bmrdevteam/Altsis)에서 확인 할 수 있습니다.
 
 문서는 아래의 섹션으로 나눠져 있습니다.
 
-* [README](https://github.com/bmrdevteam/school-information-system/blob/document/README.md)
-* [WIKI](https://github.com/bmrdevteam/school-information-system/wiki)
-* [CONTRIBUTOR](https://github.com/bmrdevteam/school-information-system/blob/document/CONTRIBUTOR.md)
-* [CONTRIBUTOR_COVENANT](https://github.com/bmrdevteam/school-information-system/blob/document/CONTRIBUTOR_COVENANT.md)
-* [LICENSE](https://github.com/bmrdevteam/school-information-system/blob/document/LISENCE)
+* [README](https://github.com/bmrdevteam/Altsis/blob/document/README.md)
+* [WIKI](https://github.com/bmrdevteam/Altsis/wiki)
+* [CONTRIBUTOR](https://github.com/bmrdevteam/Altsis/blob/document/CONTRIBUTOR.md)
+* [CONTRIBUTOR_COVENANT](https://github.com/bmrdevteam/Altsis/blob/document/CONTRIBUTOR_COVENANT.md)
+* [LICENSE](https://github.com/bmrdevteam/Altsis/blob/document/LISENCE)
   
-당신의 참여로  [Altsis](https://github.com/bmrdevteam/school-information-system)의 시스템 문서를 발전 시킬 수 있습니다.
+당신의 참여로  [Altsis](https://github.com/bmrdevteam/Altsis)의 시스템 문서를 발전 시킬 수 있습니다.
 
 ## 기여하는 방법
 
 이 프로젝트의 주요 목적은 Altsis의 주요 기능을 더욱 발전 시키고 많은 사람들이 더욱 쉽게 사용하도록 하기 위함입니다. Altsis는 Github를 통해서 개발하게 되는데 이는 오류를 수정하고 코드를 발전시키기 위해 좋은 도구가 됩니다. 반드시 아래 문서를 자세히 읽고 프로젝트에 동참해주세요.
 
-### [Code of Conduct](https://github.com/bmrdevteam/school-information-system/blob/document/CONTRIBUTOR_COVENANT.md)
+### [Code of Conduct](https://github.com/bmrdevteam/Altsis/blob/document/CONTRIBUTOR_COVENANT.md)
 
-[Code of Conduct](https://github.com/bmrdevteam/school-information-system/blob/document/CONTRIBUTOR_COVENANT.md)는 우리 프로젝트에 참여할 때 지켜야 할 약속과 태도를 기술하고 있습니다.
+[Code of Conduct](https://github.com/bmrdevteam/Altsis/blob/document/CONTRIBUTOR_COVENANT.md)는 우리 프로젝트에 참여할 때 지켜야 할 약속과 태도를 기술하고 있습니다.
 
-### [Contributing Guide](https://github.com/bmrdevteam/school-information-system/blob/0b4c0ce6552edb88e53053553e352b19c87482b7/CONTRIBUTING.md)
+### [Contributing Guide](https://github.com/bmrdevteam/Altsis/blob/0b4c0ce6552edb88e53053553e352b19c87482b7/CONTRIBUTING.md)
 
 [contributing guide](https://reactjs.org/docs/how-to-contribute.html)를 통해서 당신이 우리 프로젝트의 오류를 수정하고 코드를 발전시키는 방법에 대해서 배울 수 있습니다.
 
 ### 좋은 첫번째 이슈
 
-당신이 이 프로젝트에 기여하기 위해서 이슈를 올리고자 할 때 [good first issues](https://github.com/bmrdevteam/school-information-system/good%20first%20issue)에 있는 이슈를 참고하시면 도움이 될 것 입니다.
+당신이 이 프로젝트에 기여하기 위해서 이슈를 올리고자 할 때 [good first issues](https://github.com/bmrdevteam/Altsis/good%20first%20issue)에 있는 이슈를 참고하시면 도움이 될 것 입니다.
 
 ### 라이센스
 
