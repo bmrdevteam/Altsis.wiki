@@ -15,8 +15,18 @@
     - 서브도메인으로 서버 주소 할당
 
 # CI/CD | Gihub Actions
-> 배포용 Access Token을 발급받고 Github secret에 등록해야 함 (🔎드라이브>"배포 튜토리얼")
-
+## 배포용 Access Token을 발급받고 Github secret에 등록 방법
+1. Personal Access Token 생성:
+  - GitHub 계정으로 로그인합니다.
+  - 오른쪽 상단의 프로필 사진을 클릭하고, "Settings"로 이동합니다.
+  - 왼쪽 메뉴에서 "Developer settings" 아래의 "Personal access tokens"을 선택합니다.
+  - "Generate token"을 클릭하고 필요한 권한을 선택합니다.
+  - 배포에 필요한 권한을 선택해야 하며, worlflow, write:packages, delete:packages를 선택합니다.
+  - 토큰을 생성하고 안전한 장소에 복사합니다.
+2. GitHub Secrets에 등록:
+  - 레포지토리로 이동하여 "Settings"를 클릭합니다.
+  - 왼쪽 메뉴에서 "Secrets"를 선택하고, "New repository secret"을 클릭하여 새로운 시크릿을 추가합니다.
+  - 시크릿 이름(GHCR_TOKEN_아이디)을 지정하고, 앞서 생성한 Personal Access Token 값을 입력합니다.
 ## 클라이언트 배포 자동화
 - See `.github > workflows > frontend-pipeline.yml`
 - frontend 브랜치에 push가 일어나면 배포가 시작됨
