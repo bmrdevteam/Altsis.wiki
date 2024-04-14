@@ -20,21 +20,21 @@ Altsis(Alternative School Infomation System)는 학교에서 다루는 모든 �
 
 **1️⃣ One-stop** : 학생의 수업, 평가, 기록, 출력을 하나의 시스템에서 관리
 
-## 시스템 구조
-* Academy(관리)
+## 시스템 모델
+* Academy(학교들)
+    * AcamdemyUser(사용자)
     * School(학교)
+        * SchoolUser(사용자)
+            * Archive(기록)
         * Season(학기)
+            * SeasonUser(사용자)
             * Syllabus(수업)
             * Enrollment(수강정보)
             * Form(양식)
-            * SeasonUser(학생, 교사)
-        * SchoolUser(학생, 교사)
-            * Archive(기록)
-    * Forms(양식)
-        * TimeTable(시간표)
-        * Syllabus(강의계획서)
-        * Docs(문서)
-    * AcamdemyUser(학생, 교사)
+        * Forms(양식)
+           * TimeTable(시간표)
+           * Syllabus(강의계획서)
+           * Docs(문서)
 
 ## [설치(backend)](https://github.com/bmrdevteam/Altsis/wiki/Docs-(new)#%EC%8B%A4%ED%96%89-%EA%B0%80%EC%9D%B4%EB%93%9C%EB%9D%BC%EC%9D%B8-1)
 ### 환경 설정
