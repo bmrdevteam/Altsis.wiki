@@ -20,7 +20,7 @@ Altsis(Alternative School Infomation System)는 학교에서 다루는 모든 �
 
 **1️⃣ One-stop** : 학생의 수업, 평가, 기록, 출력을 하나의 시스템에서 관리
 
-## 시스템 모델
+## 모델링 구조
 * Academy(학교들)
     * AcamdemyUser(사용자)
     * School(학교)
